@@ -53,7 +53,7 @@ cat service-account.json | base64
 
 - **Multi-tenant Organizations** - Each organization has isolated data
 - **Google Sheets Integration** - Read/write production data from Google Sheets
-- **Production Scheduling** - Automatic schedule calculation with work center capacity
+- **Production Scheduling** - Automatic schedule calculation around working hours and holidays
 - **Gantt Chart View** - Visual timeline of production jobs
 - **Job Locking** - Lock jobs to fixed time slots
 - **Holiday Management** - Configure holidays that affect scheduling
